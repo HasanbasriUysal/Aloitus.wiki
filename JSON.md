@@ -44,7 +44,7 @@ Perinteisella tavalla toteutettuna lukuoperaatio on  seuraava:
 ```python
 #Luetaan JSON-objekti tiedostosta
 file_to_use = open("kuntoilijat.json","r")
-data = json.load(file_to_use) 
+data = json.load(file_to_use)  #Luetaan ja muunnetaan alkuperaiseen muotoon
 file_to_use.close() #Suljetaan tiedosto
 print(data)
 ```
