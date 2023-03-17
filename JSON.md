@@ -39,4 +39,12 @@ file_to_use = open("kuntoilijat.json","w")
 json.dump(jumppari,file_to_use) #Muutetaan sanakirja Json muotoon ja tallennetaan se
 file_to_use.close() #Suljetaan tiedosto
 ```
-## 
+## JSON-tiedoston lukeminen takaisin sanakirjaksi
+Perinteisella tavalla toteutettuna lukuoperaatio on  seuraava:
+```python
+#Luetaan JSON-objekti tiedostosta
+file_to_use = open("kuntoilijat.json","r")
+data = json.load(file_to_use) 
+file_to_use.close() #Suljetaan tiedosto
+print(data)
+```
