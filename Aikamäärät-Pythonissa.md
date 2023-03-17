@@ -14,13 +14,13 @@ date = datetime.datetime(year,month,day)
 print(date)
 ```
 #Kuluvan päivän ja kellonaika
-```
+```python
 #Kuluvan päivän ja kellonajan selvittäminen
 just_now = datetime.datetime.now()
 print(just_now)
 ```
 #Kahden päivämäärän ero päivinä
-```
+```python
 #Funktio. joka laskee päivämäärien eron päivinä
 def datediff(d1, d2):
     d1 = datetime.datetime.strptime(d1, "%Y-%m-%d")
