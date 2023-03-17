@@ -32,7 +32,7 @@ print(ero)
 ```
 päivämäärien muotoilussa ja käsitelyssä käyttävät muotoilumerkit [löytyvät täältä.](https://www.w3schools.com/python/python_datetime.asp)
 
-##Kahden kellonajan välinen ero
+## Kahden kellonajan välinen ero
 ```python
 # Funktio, joka laskee kahden kellonajan välisen eron tunteina
 def timediff(t1, t2):
