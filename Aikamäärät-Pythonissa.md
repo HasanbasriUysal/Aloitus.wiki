@@ -1,7 +1,7 @@
 #Päivämäärät ja kellonajat
 Python ei suoraan sisällä päivämäärä-kellonaika tietotyyppeejä. Ne saa käyttöön pythonin perusasennukseen kuuluvan kirjaton avulla. 
 
-##Päivämäärän muodostaminen
+## Päivämäärän muodostaminen
 
 ```python
 import datetime # Pythonin sisainen kirjasto aikamuotojen kasittelyyn
@@ -13,13 +13,13 @@ day = 17
 date = datetime.datetime(year,month,day)
 print(date)
 ```
-#Kuluvan päivän ja kellonaika
+## Kuluvan päivän ja kellonaika
 ```python
 #Kuluvan päivän ja kellonajan selvittäminen
 just_now = datetime.datetime.now()
 print(just_now)
 ```
-#Kahden päivämäärän ero päivinä
+## Kahden päivämäärän ero päivinä
 ```python
 #Funktio. joka laskee päivämäärien eron päivinä
 def datediff(d1, d2):
@@ -30,3 +30,4 @@ def datediff(d1, d2):
 ero = datediff("2023-03-17","2023-01-20")
 print(ero)
 ```
+päivämäärien muotoilussa ja käsitelyssä käyttävät muotoilumerkit [löytyvät täältä.](https://www.w3schools.com/python/python_datetime.asp)
